@@ -1,2 +1,21 @@
 # Ważne daty Forum. Edycja w CMS: Ważne daty.
-terminy: []
+# Terminy przykładowe (dane testowe).
+terminy:
+  - etykieta: Pierwszy komunikat
+    data: 2026-09-15
+    link: aktualnosci/2026-09-15-pierwszy-komunikat
+  - etykieta: Propozycje sesji tematycznych
+    data: 2027-01-31
+    poprzedniaData: 2027-01-15
+    link: rejestracja/zasady-sesji
+  - etykieta: Rejestracja uczestników – I tura
+    data: 2027-03-01
+    link: rejestracja/jak-sie-zarejestrowac
+  - etykieta: Nadsyłanie abstraktów
+    data: 2027-04-30
+    link: rejestracja/zasady-wystapien
+  - etykieta: Opłata konferencyjna (niższa stawka)
+    data: 2027-05-31
+    link: rejestracja/oplaty
+  - etykieta: 11. Forum Matematyków Polskich
+    data: 2027-09-06

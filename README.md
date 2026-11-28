@@ -25,6 +25,12 @@ ważne daty, prelegenci i FAQ (Markdown i YAML) oraz obrazy.
 Wpis `aktualnosci/2026-11-28-ruszaja-prace-nad-strona.md` jest szkicem testowym (`szkic: true`).
 Można go usunąć.
 
+Pozostałe wpisy, prelegenci i terminy w tym repozytorium są **przykładowe i zmyślone** (etap 1 –
+wygląd strony na danych testowych). Przed startem strony podmieniamy je na prawdziwe treści.
+
+Uwaga dla redaktorów: akapit zaczynający się od liczby z kropką (np. „11. Forum…”) Markdown
+zamienia w listę numerowaną. Napisz wtedy `11\. Forum…` albo zacznij zdanie inaczej.
+
 ## Dostęp dla redaktorów
 
 Redaktor potrzebuje konta GitHub z uprawnieniem *Write* do tego repozytorium (zespół „Redakcja”)

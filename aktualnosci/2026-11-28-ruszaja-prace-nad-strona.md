@@ -1,7 +1,7 @@
 ---
-tytul: Ruszają prace nad stroną Forum
+tytul: "Ruszają prace nad stroną Forum"
 data: 2026-11-28
-zajawka: Przygotowujemy stronę 11. Forum Matematyków Polskich.
+zajawka: "Przygotowujemy stronę 11. Forum Matematyków Polskich."
 szkic: true
 ---
 
