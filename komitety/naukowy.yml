@@ -1,0 +1,51 @@
+# Komitet naukowy. Edycja w CMS: Komitety. Skład przykładowy (dane testowe).
+# Strona układa osoby alfabetycznie po nazwisku – kolejność w pliku nie ma znaczenia.
+osoby:
+  - imie: Osoba
+    nazwisko: testowa 1
+    afiliacja: Uczelnia testowa 1
+    opis: Dziedzina testowa 1
+  - imie: Osoba
+    nazwisko: testowa 2
+    afiliacja: Uczelnia testowa 2
+    opis: Dziedzina testowa 2
+  - imie: Osoba
+    nazwisko: testowa 3
+    afiliacja: Uczelnia testowa 3
+    opis: Dziedzina testowa 3
+  - imie: Osoba
+    nazwisko: testowa 4
+    afiliacja: Uczelnia testowa 4
+    opis: Dziedzina testowa 4
+  - imie: Osoba
+    nazwisko: testowa 5
+    afiliacja: Uczelnia testowa 5
+    opis: Dziedzina testowa 5
+  - imie: Osoba
+    nazwisko: testowa 6
+    afiliacja: Uczelnia testowa 6
+    opis: Dziedzina testowa 6
+  - imie: Osoba
+    nazwisko: testowa 7
+    afiliacja: Uczelnia testowa 7
+    opis: Dziedzina testowa 7
+  - imie: Osoba
+    nazwisko: testowa 8
+    afiliacja: Uczelnia testowa 8
+    opis: Dziedzina testowa 8
+  - imie: Osoba
+    nazwisko: testowa 9
+    afiliacja: Uczelnia testowa 1
+    opis: Dziedzina testowa 9
+  - imie: Osoba
+    nazwisko: testowa 10
+    afiliacja: Uczelnia testowa 2
+    opis: Dziedzina testowa 10
+  - imie: Osoba
+    nazwisko: testowa 11
+    afiliacja: Uczelnia testowa 3
+    opis: Dziedzina testowa 11
+  - imie: Osoba
+    nazwisko: testowa 12
+    afiliacja: Uczelnia testowa 4
+    opis: Dziedzina testowa 12

@@ -1,0 +1,38 @@
+# Opłaty konferencyjne i zasady płatności. Edycja w CMS: Opłaty.
+# Kwoty, odbiorca i zasady przykładowe (dane testowe) – ustali komitet.
+#
+# Daty biorą się z Ważnych dat (po id terminu), więc zmiana terminu zmienia też tabelę i zasady.
+# W tekstach {oplata}, {koniec} itd. strona wstawia datę terminu o tym id.
+
+# Do tego terminu (włącznie) obowiązuje niższa stawka.
+nizszaDo: oplata
+# Ostatni dzień płatności.
+terminPlatnosci: koniec
+
+kategorie:
+  - nazwa: Członkowie PTM z opłaconą składką
+    nizsza: 900
+    wyzsza: 1100
+  - nazwa: Pozostali uczestnicy
+    nizsza: 1100
+    wyzsza: 1300
+  - nazwa: Doktoranci i studenci
+    nizsza: 500
+    wyzsza: 650
+  - nazwa: Osoba towarzysząca
+    nizsza: 400
+    wyzsza: 450
+
+platnosc:
+  - etykieta: Odbiorca
+    tekst: Polskie Towarzystwo Matematyczne (do potwierdzenia)
+  - etykieta: Numer konta
+    tekst: w panelu uczestnika, po wysłaniu zgłoszenia
+  - etykieta: Tytuł przelewu
+    tekst: FMP2027, imię i nazwisko, numer zgłoszenia
+  - etykieta: Termin
+    tekst: do {koniec}
+  - etykieta: Faktura
+    tekst: po zaksięgowaniu wpłaty, w KSeF; dane do faktury (z NIP dla instytucji) podajesz w zgłoszeniu
+
+rezygnacja: Do {oplata} zwracamy całą opłatę minus 20 zł, do {koniec} – połowę minus 20 zł. Później opłata nie podlega zwrotowi.

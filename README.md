@@ -1,7 +1,8 @@
 # Web-Tresci – treści strony 11. FMP
 
 Treści strony 11. Forum Matematyków Polskich edytowane w Sveltia CMS: aktualności, strony,
-ważne daty, prelegenci i FAQ (Markdown i YAML) oraz obrazy.
+ważne daty, opłaty, komitety, partnerzy, historia Forów i prelegenci (Markdown i YAML) oraz obrazy.
+Program (sesje, referaty, sale) nie jest tutaj: przychodzi z backendu.
 
 - Panel redakcji: <https://ptm-zjazd.github.io/Web-Core/admin/>. Kod panelu i jego konfiguracja
   są w repozytorium `Web-Core` (`public/admin/config.yml`), nie tutaj. Dzięki temu token redaktora nie
@@ -16,17 +17,21 @@ ważne daty, prelegenci i FAQ (Markdown i YAML) oraz obrazy.
 
 | Katalog | Zawartość |
 |---|---|
-| `aktualnosci/` | wpisy `RRRR-MM-DD-tytul.md`, obrazy w `aktualnosci/obrazy/` |
-| `strony/` | strony statyczne, obrazy w `strony/obrazy/` |
-| `wazne-daty/terminy.yml` | lista terminów |
-| `prelegenci/` | wykłady plenarne i laureaci, zdjęcia w `prelegenci/obrazy/` |
-| `faq/` | pytania i odpowiedzi |
+| `aktualnosci/` | komunikaty `RRRR-MM-DD-tytul.md` (lista rozwijana w Aktualnościach), obrazy w `aktualnosci/obrazy/` |
+| `strony/` | strony Pobytu (`pobyt`, `dojazd`, `noclegi`, `gdansk`) i strony prawne: wstęp, zestawienie (etykieta – tekst), treść, obrazy w `strony/obrazy/` |
+| `wazne-daty/terminy.yml` | terminy: oś czasu na głównej, terminy i daty w Rejestracji |
+| `oplaty/oplaty.yml` | tabela opłat (stawka niższa/wyższa), dane do przelewu, zasady rezygnacji |
+| `komitety/` | komitet naukowy i organizacyjny (osoby; strona sortuje alfabetycznie) |
+| `partnerzy/partnerzy.yml` | organizatorzy, patroni i sponsorzy |
+| `historia/fora.yml` | poprzednie Fora |
+| `prelegenci/` | wykłady plenarne: biogram w treści pliku, zdjęcia w `prelegenci/obrazy/` |
 
-Wpis `aktualnosci/2026-11-28-ruszaja-prace-nad-strona.md` jest szkicem testowym (`szkic: true`).
+Wpis `aktualnosci/2026-11-28-komunikat-testowy-5.md` jest szkicem testowym (`szkic: true`).
 Można go usunąć.
 
-Pozostałe wpisy, prelegenci i terminy w tym repozytorium są **przykładowe i zmyślone** (etap 1 –
-wygląd strony na danych testowych). Przed startem strony podmieniamy je na prawdziwe treści.
+Wszystkie wpisy, osoby, uczelnie, terminy i kwoty w tym repozytorium są **przykładowe i zmyślone**
+(etap 1 – wygląd strony na danych testowych, nazwy w rodzaju „Prelegent testowy 3”, „Uczelnia testowa 2”).
+Przed startem strony podmieniamy je na prawdziwe treści.
 
 Uwaga dla redaktorów: akapit zaczynający się od liczby z kropką (np. „11. Forum…”) Markdown
 zamienia w listę numerowaną. Napisz wtedy `11\. Forum…` albo zacznij zdanie inaczej.

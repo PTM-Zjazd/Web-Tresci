@@ -1,0 +1,14 @@
+# Poprzednie Fora Matematyków Polskich. Edycja w CMS: Poprzednie Fora.
+# Lista do uzupełnienia sprawdzonymi danymi: miasto, rok i adres strony każdego Forum.
+# Puste pole – strona pisze „do uzupełnienia”.
+fora:
+  - numer: 10
+  - numer: 9
+  - numer: 8
+  - numer: 7
+  - numer: 6
+  - numer: 5
+  - numer: 4
+  - numer: 3
+  - numer: 2
+  - numer: 1

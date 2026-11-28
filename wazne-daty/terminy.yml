@@ -1,21 +1,39 @@
-# Ważne daty Forum. Edycja w CMS: Ważne daty.
-# Terminy przykładowe (dane testowe).
+# Ważne daty Forum – jedno źródło dla całej strony: oś czasu na stronie głównej,
+# „Najbliższy termin”, terminy, tabela opłat i zasady rezygnacji na stronie Rejestracji.
+# Edycja w CMS: Ważne daty. Terminy przykładowe (dane testowe).
+#
+# id      – stały identyfikator (opłaty i rezygnacja odwołują się do terminu po id)
+# data    – dzień terminu; dataDo – ostatni dzień, gdy termin trwa kilka dni (samo Forum)
+# etykieta, krotka – puste: strona napisze datę sama („31 stycznia 2027”, „31.01”)
+# opis    – co się dzieje tego dnia
+# rejestracja – czy termin pokazać w „Terminach” na stronie Rejestracji
 terminy:
-  - etykieta: Pierwszy komunikat
-    data: 2026-09-15
-    link: aktualnosci/2026-09-15-pierwszy-komunikat
-  - etykieta: Propozycje sesji tematycznych
+  - id: ogloszenie
+    data: 2026-11-01
+    opis: Ogłoszenie 11. Forum
+    rejestracja: false
+  - id: sesje
     data: 2027-01-31
-    poprzedniaData: 2027-01-15
-    link: rejestracja/zasady-sesji
-  - etykieta: Rejestracja uczestników – I tura
+    opis: Propozycje sesji tematycznych
+    rejestracja: false
+  - id: rejestracja
     data: 2027-03-01
-    link: rejestracja/jak-sie-zarejestrowac
-  - etykieta: Nadsyłanie abstraktów
-    data: 2027-04-30
-    link: rejestracja/zasady-wystapien
-  - etykieta: Opłata konferencyjna (niższa stawka)
-    data: 2027-05-31
-    link: rejestracja/oplaty
-  - etykieta: 11. Forum Matematyków Polskich
+    opis: Otwarcie rejestracji
+    rejestracja: true
+  - id: abstrakty
+    data: 2027-05-15
+    opis: Nadsyłanie abstraktów
+    rejestracja: true
+  - id: oplata
+    data: 2027-06-30
+    opis: Opłata w niższej stawce
+    rejestracja: true
+  - id: koniec
+    data: 2027-07-31
+    opis: Koniec rejestracji i ostatni dzień opłaty
+    rejestracja: true
+  - id: forum
     data: 2027-09-06
+    dataDo: 2027-09-10
+    opis: 11. Forum w Gdańsku
+    rejestracja: true
