@@ -1,0 +1,75 @@
+# Web-Tresci – treści strony 11. FMP
+
+Treści strony 11. Forum Matematyków Polskich edytowane w Sveltia CMS: aktualności, strony,
+ważne daty, prelegenci i FAQ (Markdown i YAML) oraz obrazy.
+
+- Panel redakcji: <https://ptm-zjazd.github.io/Web-Core/admin/>. Kod panelu i jego konfiguracja
+  są w repozytorium `Web-Core` (`public/admin/config.yml`), nie tutaj. Dzięki temu token redaktora nie
+  pozwala zmienić żadnego kodu działającego na stronie.
+- Stronę buduje `Web-Core`. Po każdej zmianie na `main` workflow `przebuduj-strone.yml` uruchamia build
+  w `Web-Core`. Nowa wersja jest na stronie po kilku minutach.
+- Wpis niezgodny ze schematem (np. brak tytułu) zatrzymuje build. Strona zostaje wtedy w poprzedniej
+  wersji, a błąd widać w Actions repozytorium `Web-Core`.
+- Surowy HTML w Markdownie jest przy budowie usuwany (rehype-sanitize).
+
+## Struktura
+
+| Katalog | Zawartość |
+|---|---|
+| `aktualnosci/` | wpisy `RRRR-MM-DD-tytul.md`, obrazy w `aktualnosci/obrazy/` |
+| `strony/` | strony statyczne, obrazy w `strony/obrazy/` |
+| `wazne-daty/terminy.yml` | lista terminów |
+| `prelegenci/` | wykłady plenarne i laureaci, zdjęcia w `prelegenci/obrazy/` |
+| `faq/` | pytania i odpowiedzi |
+
+Wpis `aktualnosci/2026-11-28-ruszaja-prace-nad-strona.md` jest szkicem testowym (`szkic: true`).
+Można go usunąć.
+
+## Dostęp dla redaktorów
+
+Redaktor potrzebuje konta GitHub z uprawnieniem *Write* do tego repozytorium (zespół „Redakcja”)
+i własnego tokenu:
+
+1. GitHub → Settings → Developer settings → Personal access tokens → **Fine-grained tokens** →
+   Generate new token.
+2. Resource owner: **PTM-Zjazd**. Repository access: **Only select repositories** → `Web-Tresci`.
+3. Permissions → Repository permissions → **Contents: Read and write** (Metadata: Read dodaje się sam).
+   Nic więcej.
+4. Termin ważności: najwyżej 90 dni. Administrator organizacji zatwierdza token.
+5. W panelu `/admin/` wybierz „Zaloguj się za pomocą tokenu dostępu” i wklej token.
+
+Token działa tylko na `Web-Tresci`. Nie daje dostępu do kodu strony, backendu ani danych uczestników.
+Token bez uprawnienia *Workflows* nie może też zmienić plików w `.github/workflows/`.
+Zgubiony token unieważnij od razu w tych samych ustawieniach.
+
+## Sekret do przebudowy strony
+
+Workflow `przebuduj-strone.yml` potrzebuje sekretu **`WEB_CORE_DISPATCH_TOKEN`**:
+
+1. Fine-grained token (najlepiej na koncie administratora technicznego). Resource owner: **PTM-Zjazd**,
+   repozytoria: tylko **`Web-Core`**.
+2. Permissions → **Actions: Read and write**. Nic więcej, w szczególności bez *Contents*.
+3. Web-Tresci → Settings → Secrets and variables → Actions → New repository secret →
+   nazwa `WEB_CORE_DISPATCH_TOKEN`.
+4. Zapisz w kalendarzu datę wygaśnięcia tokenu. Po wygaśnięciu treści przestaną się publikować
+   do czasu podmiany sekretu (nocny build w `Web-Core` nadal działa).
+
+Wyzwalacz to `workflow_dispatch`, nie `repository_dispatch`, bo ten drugi wymaga *Contents: write*
+w `Web-Core`.
+
+## Czego nigdy nie commitujemy
+
+- **Danych uczestników**, także testowych: list, eksportów (`*.csv`, `*.xlsx`), katalogu `dane/`.
+  W CMS są tylko treści publiczne.
+- **Tokenów, haseł i sekretów**, także w treści wpisów.
+- **Adresów wdrożeń z kluczami.**
+
+Repozytorium jest publiczne, więc wszystko, co tu trafi, jest od razu widoczne dla każdego.
+
+## Ustawienia do włączenia ręcznie
+
+- [ ] **Ochrona `main`** (Settings → Rules → branch ruleset): zablokuj usuwanie i force push.
+      Bez wymogu pull requestów, bo CMS zapisuje bezpośrednio na `main`.
+- [ ] **Sekret** `WEB_CORE_DISPATCH_TOKEN` (wyżej).
+- [ ] **Bezpieczeństwo** (Settings → Advanced Security): secret scanning i push protection.
+- [ ] **Dostęp**: zespół „Redakcja” z uprawnieniem *Write* tylko do tego repozytorium.

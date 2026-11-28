@@ -1,0 +1,14 @@
+# --- Bezpieczeństwo: tego nigdy nie commitujemy (zob. README) ---
+.clasp.json
+.clasprc.json
+.env*
+dane/
+*.csv
+*.xlsx
+
+# --- Edytory i system ---
+.vscode/
+.idea/
+.claude/
+.DS_Store
+Thumbs.db

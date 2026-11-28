@@ -1,0 +1,36 @@
+# Po każdej zmianie treści na main uruchamia build strony w Web-Core
+# (workflow_dispatch workflowu strona.yml).
+#
+# Sekret WEB_CORE_DISPATCH_TOKEN: fine-grained PAT z dostępem tylko do
+# PTM-Zjazd/Web-Core i uprawnieniem Actions: Read and write (zob. README).
+# Nie używamy repository_dispatch, bo wymaga Contents: write w Web-Core.
+
+name: Przebuduj stronę
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: przebuduj-strone
+  cancel-in-progress: true
+
+jobs:
+  przebuduj:
+    name: Uruchom build w Web-Core
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: workflow_dispatch → Web-Core
+        env:
+          GH_TOKEN: ${{ secrets.WEB_CORE_DISPATCH_TOKEN }}
+        run: |
+          if [ -z "$GH_TOKEN" ]; then
+            echo "::error::Brak sekretu WEB_CORE_DISPATCH_TOKEN. Instrukcja w README repozytorium."
+            exit 1
+          fi
+          gh workflow run strona.yml --repo PTM-Zjazd/Web-Core --ref main
+          echo "Build uruchomiony: https://github.com/PTM-Zjazd/Web-Core/actions/workflows/strona.yml" >> "$GITHUB_STEP_SUMMARY"
