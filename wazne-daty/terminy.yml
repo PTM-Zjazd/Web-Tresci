@@ -1,12 +1,15 @@
-# Ważne daty Forum – jedno źródło dla całej strony: oś czasu na stronie głównej,
-# „Najbliższy termin”, terminy, tabela opłat i zasady rezygnacji na stronie Rejestracji.
+# Ważne daty Forum – jedno źródło dla całej strony: oś czasu na stronie głównej, „Najbliższy termin”,
+# zgłaszanie sesji, terminy Rejestracji, nagłówki tabeli opłat, termin na blankiecie przelewu,
+# schodki zwrotu i pojawienie się „Na miejscu” w menu (termin forum + 4 dni).
 # Edycja w CMS: Ważne daty. Terminy przykładowe (dane testowe).
 #
-# id      – stały identyfikator (opłaty i rezygnacja odwołują się do terminu po id)
+# id      – stały identyfikator (opłaty, zwroty i strony odwołują się do terminu po id)
 # data    – dzień terminu; dataDo – ostatni dzień, gdy termin trwa kilka dni (samo Forum)
 # etykieta, krotka – puste: strona napisze datę sama („31 stycznia 2027”, „31.01”)
 # opis    – co się dzieje tego dnia
 # rejestracja – czy termin pokazać w „Terminach” na stronie Rejestracji
+# link, etykieta_linku – link na karcie terminu na osi czasu i przy „Najbliższym terminie”
+#           (ścieżka podstrony, np. rejestracja#oplaty, albo adres https://)
 terminy:
   - id: ogloszenie
     data: 2026-11-01
@@ -16,24 +19,36 @@ terminy:
     data: 2027-01-31
     opis: Propozycje sesji tematycznych
     rejestracja: false
+    link: rejestracja#zgloszenie-sesji
+    etykieta_linku: Jak zgłosić sesję
   - id: rejestracja
     data: 2027-03-01
     opis: Otwarcie rejestracji
     rejestracja: true
+    link: rejestracja
+    etykieta_linku: Rejestracja
   - id: abstrakty
     data: 2027-05-15
     opis: Nadsyłanie abstraktów
     rejestracja: true
+    link: rejestracja
+    etykieta_linku: Rejestracja
   - id: oplata
     data: 2027-06-30
     opis: Opłata w niższej stawce
     rejestracja: true
+    link: rejestracja#oplaty
+    etykieta_linku: Opłaty
   - id: koniec
     data: 2027-07-31
     opis: Koniec rejestracji i ostatni dzień opłaty
     rejestracja: true
+    link: rejestracja
+    etykieta_linku: Rejestracja
   - id: forum
     data: 2027-09-06
     dataDo: 2027-09-10
     opis: 11. Forum w Gdańsku
     rejestracja: true
+    link: program
+    etykieta_linku: Program

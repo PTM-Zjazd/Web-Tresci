@@ -1,38 +1,36 @@
-# Opłaty konferencyjne i zasady płatności. Edycja w CMS: Opłaty.
-# Kwoty, odbiorca i zasady przykładowe (dane testowe) – ustali komitet.
+# Opłaty konferencyjne (wariant D: tabela, blankiet przelewu, schodki zwrotu). Edycja w CMS: Opłaty.
+# Kategorie, kwoty, zakres opłaty i zasady zwrotu przykładowe (dane testowe) – ustali komitet.
 #
-# Daty biorą się z Ważnych dat (po id terminu), więc zmiana terminu zmienia też tabelę i zasady.
-# W tekstach {oplata}, {koniec} itd. strona wstawia datę terminu o tym id.
+# Daty biorą się z Ważnych dat (po id terminu), więc zmiana terminu zmienia też tabelę, blankiet i schodki.
+# Kwota pusta – strona pisze „XX zł” (do ustalenia).
 
 # Do tego terminu (włącznie) obowiązuje niższa stawka.
 nizszaDo: oplata
-# Ostatni dzień płatności.
+# Ostatni dzień płatności (druga kolumna tabeli i termin na blankiecie).
 terminPlatnosci: koniec
 
 kategorie:
-  - nazwa: Członkowie PTM z opłaconą składką
-    nizsza: 900
-    wyzsza: 1100
-  - nazwa: Pozostali uczestnicy
-    nizsza: 1100
-    wyzsza: 1300
-  - nazwa: Doktoranci i studenci
-    nizsza: 500
-    wyzsza: 650
-  - nazwa: Osoba towarzysząca
-    nizsza: 400
-    wyzsza: 450
+  - nazwa: Kategoria I
+  - nazwa: Kategoria II
+  - nazwa: Kategoria III
 
-platnosc:
-  - etykieta: Odbiorca
-    tekst: Polskie Towarzystwo Matematyczne (do potwierdzenia)
-  - etykieta: Numer konta
-    tekst: w panelu uczestnika, po wysłaniu zgłoszenia
-  - etykieta: Tytuł przelewu
-    tekst: FMP2027, imię i nazwisko, numer zgłoszenia
-  - etykieta: Termin
-    tekst: do {koniec}
-  - etykieta: Faktura
-    tekst: po zaksięgowaniu wpłaty, w KSeF; dane do faktury (z NIP dla instytucji) podajesz w zgłoszeniu
+obejmuje: "W opłacie: udział we wszystkich sesjach, materiały, przerwy kawowe, obiady, kolacja Forum i wycieczka. Nocleg osobno."
+uwagi: "Kwoty brutto, z VAT. Opłaty bankowe po stronie wpłacającego. Sprawy finansowe: Osoba testowa 15, finanse@example.org."
 
-rezygnacja: Do {oplata} zwracamy całą opłatę minus 20 zł, do {koniec} – połowę minus 20 zł. Później opłata nie podlega zwrotowi.
+# Blankiet przelewu (wzór). Pełny numer rachunku uczestnik zobaczy w panelu, po wysłaniu zgłoszenia.
+przelew:
+  odbiorca: Polskie Towarzystwo Matematyczne
+  tytul: FMP2027 · Imię Nazwisko · nr zgłoszenia
+  faktura: Fakturę wystawiamy po zaksięgowaniu wpłaty, w KSeF. Dane do faktury podajesz w zgłoszeniu.
+
+# Zwrot przy rezygnacji – schodki. do: id terminu (puste – „później”); procent: część opłaty do zwrotu.
+# Bez potrąceń.
+zwrot:
+  - do: oplata
+    procent: 100
+    etykieta: całość
+  - do: koniec
+    procent: 50
+    etykieta: połowa
+  - procent: 0
+    etykieta: bez zwrotu

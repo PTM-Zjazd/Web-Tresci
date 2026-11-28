@@ -1,11 +1,16 @@
 # Organizatorzy, patroni i sponsorzy. Edycja w CMS: Partnerzy.
-# Patroni i sponsorzy testowi. Logo: plik SVG lub PNG w partnerzy/obrazy/ (puste – znak zastępczy).
+# Współorganizatorzy, patroni i sponsorzy testowi. Logo: miejsce zastępcze (oficjalne pliki dojdą później).
 organizatorzy:
   - rola: Organizator
     nazwa: Polskie Towarzystwo Matematyczne
     opis: i jego Oddział Gdański
+    link: https://www.ptm.org.pl/
+  - rola: Organizator
+    nazwa: Uniwersytet Gdański
+    opis: Wydział Matematyki, Fizyki i Informatyki
+    link: https://ug.edu.pl/
   - rola: Współorganizator
-    nazwa: Uczelnia-gospodarz w Gdańsku
+    nazwa: Współorganizator testowy 1
     opis: do ustalenia
 patroni:
   - nazwa: Patron testowy 1

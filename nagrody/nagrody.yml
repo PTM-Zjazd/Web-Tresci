@@ -1,0 +1,5 @@
+# Nagrody PTM i Międzynarodowa Nagroda im. Stefana Banacha. Edycja w CMS: Nagrody.
+# Laureaci to wpisy w Prelegentach z rodzajem „laureat”.
+# ogloszeni: false – strona Nagrody pokazuje tylko wstęp i terminy, a strona główna nie ma podsekcji
+# „Laureaci nagród”. Laureaci testowi.
+ogloszeni: true

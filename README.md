@@ -1,7 +1,7 @@
 # Web-Tresci – treści strony 11. FMP
 
-Treści strony 11. Forum Matematyków Polskich edytowane w Sveltia CMS: aktualności, strony,
-ważne daty, opłaty, komitety, partnerzy, historia Forów i prelegenci (Markdown i YAML) oraz obrazy.
+Treści strony 11. Forum Matematyków Polskich edytowane w Sveltia CMS: strony, ważne daty, opłaty,
+komitety, partnerzy, poprzednie Fora, nagrody i prelegenci (Markdown i YAML) oraz obrazy.
 Program (sesje, referaty, sale) nie jest tutaj: przychodzi z backendu.
 
 - Panel redakcji: <https://ptm-zjazd.github.io/Web-Core/admin/>. Kod panelu i jego konfiguracja
@@ -17,17 +17,14 @@ Program (sesje, referaty, sale) nie jest tutaj: przychodzi z backendu.
 
 | Katalog | Zawartość |
 |---|---|
-| `aktualnosci/` | komunikaty `RRRR-MM-DD-tytul.md` (lista rozwijana w Aktualnościach), obrazy w `aktualnosci/obrazy/` |
-| `strony/` | strony Pobytu (`pobyt`, `dojazd`, `noclegi`, `gdansk`) i strony prawne: wstęp, zestawienie (etykieta – tekst), treść, obrazy w `strony/obrazy/` |
-| `wazne-daty/terminy.yml` | terminy: oś czasu na głównej, terminy i daty w Rejestracji |
-| `oplaty/oplaty.yml` | tabela opłat (stawka niższa/wyższa), dane do przelewu, zasady rezygnacji |
+| `strony/` | „O wydarzeniu” na stronie głównej (`o-wydarzeniu`), Edukacja (`edukacja`), Pobyt (`pobyt`, `miejsce`, `dojazd`, `noclegi`, `gdansk`) i strony prawne: wstęp, zestawienie (etykieta – tekst), link pod nim (np. „Otwórz w mapach”, bez osadzonej mapy), listy z nagłówkiem (np. Sale), treść, obrazy w `strony/obrazy/`. Linki w treści piszemy od korzenia strony, np. `/program/edukacja/` |
+| `wazne-daty/terminy.yml` | terminy – jedno źródło: oś czasu na głównej (z linkiem na karcie), „Najbliższy termin”, zgłaszanie sesji, terminy, tabela opłat, blankiet i schodki zwrotu w Rejestracji, „Na miejscu” w menu w czasie Forum |
+| `oplaty/oplaty.yml` | kategorie i stawki (puste – „XX zł”), co obejmuje opłata, uwagi, blankiet przelewu (wzór, bez numeru rachunku), schodki zwrotu przy rezygnacji; daty przez identyfikatory z Ważnych dat |
 | `komitety/` | komitet naukowy i organizacyjny (osoby; strona sortuje alfabetycznie) |
-| `partnerzy/partnerzy.yml` | organizatorzy, patroni i sponsorzy |
-| `historia/fora.yml` | poprzednie Fora |
-| `prelegenci/` | wykłady plenarne: biogram w treści pliku, zdjęcia w `prelegenci/obrazy/` |
-
-Wpis `aktualnosci/2026-11-28-komunikat-testowy-5.md` jest szkicem testowym (`szkic: true`).
-Można go usunąć.
+| `partnerzy/partnerzy.yml` | organizatorzy (PTM i UG z linkiem – trafiają do stopki), patroni i sponsorzy |
+| `poprzednie-fora/fora.yml` | poprzednie Fora: numer, miasto, daty, gospodarz (tylko potwierdzony), strona |
+| `nagrody/nagrody.yml` | `ogloszeni` – czy pokazywać laureatów (strona Nagrody i strona główna) |
+| `prelegenci/` | wykłady plenarne i laureaci nagród (`rodzaj`, `nagroda`, `nagrodaKrotka`, `grupaNagrody`, `wystapienie` – identyfikator wykładu w programie): biogram w treści pliku, zdjęcia w `prelegenci/obrazy/` |
 
 Wszystkie wpisy, osoby, uczelnie, terminy i kwoty w tym repozytorium są **przykładowe i zmyślone**
 (etap 1 – wygląd strony na danych testowych, nazwy w rodzaju „Prelegent testowy 3”, „Uczelnia testowa 2”).
