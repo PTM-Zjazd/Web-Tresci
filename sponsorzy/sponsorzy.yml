@@ -1,0 +1,11 @@
+# Sponsorzy (strona główna i O Forum → Organizatorzy i patronat). Edycja w CMS: Sponsorzy.
+# Bez logo strona pokazuje miejsce z nazwą. Dane testowe.
+sponsorzy:
+  - nazwa: Sponsor testowy 1
+    nazwa_en: Test sponsor 1
+  - nazwa: Sponsor testowy 2
+    nazwa_en: Test sponsor 2
+  - nazwa: Sponsor testowy 3
+    nazwa_en: Test sponsor 3
+  - nazwa: Sponsor testowy 4
+    nazwa_en: Test sponsor 4

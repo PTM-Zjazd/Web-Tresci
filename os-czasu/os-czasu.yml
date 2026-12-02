@@ -1,0 +1,187 @@
+# Oś czasu „Fora i zjazdy od 2006 roku” (strona O Forum). Edycja w CMS: Oś czasu.
+#
+# data   – dzień wydarzenia (wystarczy przybliżony: wyznacza miejsce na osi i to, czy już było)
+# typ    – forum (duża kulka) albo zjazd, kongres, jubileusz (mała kulka)
+# krotka – krótka nazwa nad kulką; kiedy – np. „Wrzesień 2006” (puste: miesiąc i rok z daty)
+# link   – strona wydarzenia (http:// albo https://)
+# 11. Forum strona dopisuje sama z Ważnych dat (termin „forum”). *_en – wersja angielska.
+wydarzenia:
+  - data: 2006-09-06
+    typ: forum
+    nazwa: 1. Forum Matematyków Polskich
+    nazwa_en: 1st Forum of Polish Mathematicians
+    krotka: 1. Forum
+    krotka_en: 1st Forum
+    kiedy: Wrzesień 2006
+    kiedy_en: September 2006
+    miasto: Gdańsk
+    link: https://www.ptm.org.pl/konferencje/i-forum-matematyk%C3%B3w-polskich-4-8-wrze%C5%9Bnia-2006-gda%C5%84sk
+  - data: 2007-07-31
+    typ: zjazd
+    nazwa: Pierwszy Wspólny Zjazd PTM i AMS
+    nazwa_en: First Joint Meeting of the PTM and the AMS
+    krotka: Zjazd PTM i AMS
+    krotka_en: PTM–AMS meeting
+    kiedy: Przełom lipca i sierpnia 2007
+    kiedy_en: Late July and early August 2007
+    miasto: Warszawa
+  - data: 2008-07-02
+    typ: forum
+    nazwa: 2. Forum Matematyków Polskich
+    nazwa_en: 2nd Forum of Polish Mathematicians
+    krotka: 2. Forum
+    krotka_en: 2nd Forum
+    kiedy: Lipiec 2008
+    kiedy_en: July 2008
+    miasto: Częstochowa
+    link: https://www.ptm.org.pl/konferencje/ii-forum-matematyk%C3%B3w-polskich-1-4-lipca-2008-czestochowa
+  - data: 2009-07-15
+    typ: forum
+    nazwa: 3. Forum Matematyków Polskich
+    nazwa_en: 3rd Forum of Polish Mathematicians
+    krotka: 3. Forum
+    krotka_en: 3rd Forum
+    kiedy: Lipiec 2009
+    kiedy_en: July 2009
+    miasto: Kraków
+    # Bez linku: strona 3forum.ptm.agh.edu.pl już nie istnieje (domena się nie rozwiązuje).
+  - data: 2010-07-02
+    typ: forum
+    nazwa: 4. Forum Matematyków Polskich
+    nazwa_en: 4th Forum of Polish Mathematicians
+    krotka: 4. Forum
+    krotka_en: 4th Forum
+    kiedy: Lipiec 2010
+    kiedy_en: July 2010
+    miasto: Olsztyn
+    link: https://www.ptm.org.pl/konferencje/iv-forum-matematyk%C3%B3w-polskich-1-3-lipca-2010-olsztyn
+  - data: 2011-09-15
+    typ: zjazd
+    nazwa: Izraelsko-Polski Zjazd Matematyczny
+    nazwa_en: Israeli-Polish Mathematical Meeting
+    krotka: Zjazd Izraelsko-Polski
+    krotka_en: Israeli-Polish meeting
+    kiedy: Wrzesień 2011
+    kiedy_en: September 2011
+    miasto: Łódź
+    link: https://www.ptm.org.pl/konferencje/izraelsko-polski-zjazd-matematyczny
+  - data: 2012-07-04
+    typ: kongres
+    nazwa: 6. Europejski Kongres Matematyczny
+    nazwa_en: 6th European Congress of Mathematics
+    krotka: Kongres Europejski
+    krotka_en: European Congress
+    kiedy: Lipiec 2012
+    kiedy_en: July 2012
+    miasto: Kraków
+    link: https://www.ptm.org.pl/konferencje/6th-european-congress-mathematics
+  - data: 2013-09-18
+    typ: forum
+    nazwa: 5. Forum Matematyków Polskich
+    nazwa_en: 5th Forum of Polish Mathematicians
+    krotka: 5. Forum
+    krotka_en: 5th Forum
+    kiedy: Wrzesień 2013
+    kiedy_en: September 2013
+    miasto: Rzeszów
+    link: https://www.ptm.org.pl/konferencje/5-forum-matematyk%C3%B3w-polskich-rzesz%C3%B3w-16-20-wrze%C5%9Bnia-2013
+  - data: 2014-09-18
+    typ: zjazd
+    nazwa: Niemiecko-Polski Zjazd Matematyczny
+    nazwa_en: German-Polish Mathematical Meeting
+    krotka: Zjazd Niemiecko-Polski
+    krotka_en: German-Polish meeting
+    kiedy: Wrzesień 2014
+    kiedy_en: September 2014
+    miasto: Poznań
+    link: https://www.ptm.org.pl/konferencje/joint-meeting-german-mathematical-society-dmv-and-polish-mathematical-society-ptm-17-20-
+  - data: 2015-09-09
+    typ: forum
+    nazwa: 6. Forum Matematyków Polskich
+    nazwa_en: 6th Forum of Polish Mathematicians
+    krotka: 6. Forum
+    krotka_en: 6th Forum
+    kiedy: Wrzesień 2015
+    kiedy_en: September 2015
+    miasto: Warszawa
+    link: https://www.ptm.org.pl/konferencje/6-forum-matematyk%C3%B3w-polskich-warszawa-7-12-wrze%C5%9Bnia-2015
+  - data: 2016-09-15
+    typ: forum
+    nazwa: 7. Forum Matematyków Polskich
+    nazwa_en: 7th Forum of Polish Mathematicians
+    krotka: 7. Forum
+    krotka_en: 7th Forum
+    kiedy: Wrzesień 2016
+    kiedy_en: September 2016
+    miasto: Olsztyn
+    link: http://7forum.ptm.org.pl/
+  - data: 2017-09-20
+    typ: forum
+    nazwa: 8. Forum Matematyków Polskich
+    nazwa_en: 8th Forum of Polish Mathematicians
+    krotka: 8. Forum
+    krotka_en: 8th Forum
+    kiedy: Wrzesień 2017
+    kiedy_en: September 2017
+    miasto: Lublin
+    link: https://www.ptm.org.pl/konferencje/8-forum-matematyk%C3%B3w-polskich-18-22-wrze%C5%9Bnia-2017-lublin
+  - data: 2018-09-18
+    typ: zjazd
+    nazwa: Polsko-Włoski Zjazd Matematyczny
+    nazwa_en: Polish-Italian Mathematical Meeting
+    krotka: Zjazd Polsko-Włoski
+    krotka_en: Polish-Italian meeting
+    kiedy: Wrzesień 2018
+    kiedy_en: September 2018
+    miasto: Wrocław
+    link: https://www.ptm.org.pl/konferencje/konferencja-umi-simai-ptm-17-20-wrze%C5%9Bnia-2018-wroc%C5%82aw
+  - data: 2019-09-05
+    typ: jubileusz
+    nazwa: Jubileuszowy Zjazd Matematyków Polskich w 100-lecie PTM
+    nazwa_en: Jubilee Congress of Polish Mathematicians for the PTM centenary
+    krotka: Zjazd w 100-lecie PTM
+    krotka_en: PTM centenary
+    kiedy: Wrzesień 2019
+    kiedy_en: September 2019
+    miasto: Kraków
+    link: https://100latptm.matinf.uj.edu.pl/
+  - data: 2023-09-15
+    typ: zjazd
+    nazwa: Hiszpańsko-Polski Zjazd Matematyczny
+    nazwa_en: Spanish-Polish Mathematical Meeting
+    krotka: Zjazd Hiszpańsko-Polski
+    krotka_en: Spanish-Polish meeting
+    kiedy: Wrzesień 2023
+    kiedy_en: September 2023
+    miasto: Łódź
+    link: https://es-pl.math.uni.lodz.pl/
+  - data: 2024-09-11
+    typ: forum
+    nazwa: 9. Forum Matematyków Polskich
+    nazwa_en: 9th Forum of Polish Mathematicians
+    krotka: 9. Forum
+    krotka_en: 9th Forum
+    kiedy: Wrzesień 2024
+    kiedy_en: September 2024
+    miasto: Katowice
+    link: https://9forum-ptm.us.edu.pl/
+  - data: 2025-09-10
+    typ: forum
+    nazwa: 10. Forum Matematyków Polskich
+    nazwa_en: 10th Forum of Polish Mathematicians
+    krotka: 10. Forum
+    krotka_en: 10th Forum
+    kiedy: Wrzesień 2025
+    kiedy_en: September 2025
+    miasto: Białystok
+    link: https://10fmp.uwb.edu.pl/
+  - data: 2026-09-09
+    typ: zjazd
+    nazwa: Polsko-Chilijski Zjazd Matematyczny
+    nazwa_en: Polish-Chilean Mathematical Meeting
+    krotka: Zjazd Polsko-Chilijski
+    krotka_en: Polish-Chilean meeting
+    kiedy: Wrzesień 2026
+    kiedy_en: September 2026
+    miasto: Wrocław
+    link: https://somachi-ptm.pwr.edu.pl/

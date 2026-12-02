@@ -17,14 +17,17 @@ Program (sesje, referaty, sale) nie jest tutaj: przychodzi z backendu.
 
 | Katalog | Zawartość |
 |---|---|
-| `strony/` | „O wydarzeniu” na stronie głównej (`o-wydarzeniu`), Edukacja (`edukacja`), Pobyt (`pobyt`, `miejsce`, `dojazd`, `noclegi`, `gdansk`) i strony prawne: wstęp, zestawienie (etykieta – tekst), link pod nim (np. „Otwórz w mapach”, bez osadzonej mapy), listy z nagłówkiem (np. Sale), treść, obrazy w `strony/obrazy/`. Linki w treści piszemy od korzenia strony, np. `/program/edukacja/` |
+| `strony/` | „O wydarzeniu” na stronie głównej (`o-wydarzeniu`), Edukacja (`edukacja`), Pobyt (`pobyt`, `miejsce`, `dojazd`, `noclegi`, `gdansk`, `na-miejscu`), O Forum (`o-forum`, `komitet-naukowy`, `komitet-organizacyjny`, `organizatorzy`, `kontakt`): wstęp, nagłówek i treść (Pobyt), zestawienie (etykieta – tekst), listy (etykieta – wartość – dopisek, z linkiem, np. „Otwórz w mapach” – bez osadzonej mapy), obrazy w `strony/obrazy/`. Linki w treści piszemy od korzenia strony, np. `/program/edukacja/` |
+| `strony-tekstowe/` | strony ze stopki: Polityka prywatności, Deklaracja dostępności, O stronie – tytuł, zdanie pod nim, „Ostatnia zmiana”, sekcje (kotwica, nagłówek do spisu treści, treść: akapity, listy „- ”, linki `[tekst](adres)`; tabelka klucz–wartość); pola `_en` – wersja angielska |
 | `wazne-daty/terminy.yml` | terminy – jedno źródło: oś czasu na głównej (z linkiem na karcie), „Najbliższy termin”, zgłaszanie sesji, terminy, tabela opłat, blankiet i schodki zwrotu w Rejestracji, „Na miejscu” w menu w czasie Forum |
 | `oplaty/oplaty.yml` | kategorie i stawki (puste – „XX zł”), co obejmuje opłata, uwagi, blankiet przelewu (wzór, bez numeru rachunku), schodki zwrotu przy rezygnacji; daty przez identyfikatory z Ważnych dat |
 | `komitety/` | komitet naukowy i organizacyjny (osoby; strona sortuje alfabetycznie) |
 | `partnerzy/partnerzy.yml` | organizatorzy (PTM i UG z linkiem – trafiają do stopki), patroni i sponsorzy |
-| `poprzednie-fora/fora.yml` | poprzednie Fora: numer, miasto, daty, gospodarz (tylko potwierdzony), strona |
+| `os-czasu/os-czasu.yml` | O Forum: oś czasu „Fora i zjazdy od 2006 roku” (data, typ, nazwa, krótka nazwa, kiedy, miasto, link); 11. Forum strona dopisuje z Ważnych dat |
 | `nagrody/nagrody.yml` | `ogloszeni` – czy pokazywać laureatów (strona Nagrody i strona główna) |
 | `prelegenci/` | wykłady plenarne i laureaci nagród (`rodzaj`, `nagroda`, `nagrodaKrotka`, `grupaNagrody`, `wystapienie` – identyfikator wykładu w programie): biogram w treści pliku, zdjęcia w `prelegenci/obrazy/` |
+| `noclegi/noclegi.yml` | Pobyt › Noclegi: propozycje (rodzaj, nazwa, gdzie, cena, link) i rezerwacja (hasło, termin) |
+| `o-gdansku/o-gdansku.yml` | Pobyt › O Gdańsku: zdjęcia miejsc (nazwa, opis, jedno ze zdjęć strony, kadr) i „Dalej od centrum” |
 
 Wszystkie wpisy, osoby, uczelnie, terminy i kwoty w tym repozytorium są **przykładowe i zmyślone**
 (etap 1 – wygląd strony na danych testowych, nazwy w rodzaju „Prelegent testowy 3”, „Uczelnia testowa 2”).

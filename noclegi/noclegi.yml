@@ -1,0 +1,42 @@
+# Noclegi (Pobyt › Noclegi): propozycje i rezerwacja. Edycja w CMS: Noclegi. Dane testowe.
+#
+# propozycje – rodzaj (Hotel, Akademik…), nazwa, gdzie (adres, odległość), cena; link – strona obiektu (https://)
+# rezerwacja – zdanie o zniżce, hasło i termin rezerwacji
+# *_en – wersja angielska (puste: polska)
+propozycje:
+  - rodzaj: Hotel
+    nazwa: Hotel testowy 1
+    nazwa_en: Test hotel 1
+    gdzie: ul. Testowa 2 · ok. 10 minut pieszo
+    gdzie_en: ul. Testowa 2 · about 10 minutes on foot
+    cena: Od XX zł za noc
+    cena_en: From XX PLN per night
+  - rodzaj: Hotel
+    nazwa: Hotel testowy 2
+    nazwa_en: Test hotel 2
+    gdzie: Główne Miasto · ok. 15 minut tramwajem
+    gdzie_en: Main Town · about 15 minutes by tram
+    cena: Od XX zł za noc
+    cena_en: From XX PLN per night
+  - rodzaj: Akademik
+    rodzaj_en: Student hall
+    nazwa: Akademik testowy 1
+    nazwa_en: Test student hall 1
+    gdzie: ok. 5 minut pieszo · pokoje dwuosobowe
+    gdzie_en: about 5 minutes on foot · double rooms
+    cena: Od XX zł za noc
+    cena_en: From XX PLN per night
+  - rodzaj: Hostel
+    nazwa: Hostel testowy 1
+    nazwa_en: Test hostel 1
+    gdzie: Główne Miasto · ok. 20 minut tramwajem
+    gdzie_en: Main Town · about 20 minutes by tram
+    cena: Od XX zł za noc
+    cena_en: From XX PLN per night
+rezerwacja:
+  opis: Jeśli hotel da zniżkę dla uczestników, podamy tu hasło i termin rezerwacji.
+  opis_en: If a hotel offers a discount for participants, we will give the code and booking deadline here.
+  haslo: Do ustalenia
+  haslo_en: To be confirmed
+  termin: data testowa
+  termin_en: test date

@@ -1,36 +1,44 @@
-# Opłaty konferencyjne (wariant D: tabela, blankiet przelewu, schodki zwrotu). Edycja w CMS: Opłaty.
-# Kategorie, kwoty, zakres opłaty i zasady zwrotu przykładowe (dane testowe) – ustali komitet.
+# Opłaty konferencyjne i dane do przelewu (Rejestracja, makieta v4). Edycja w CMS: Opłaty.
+# Kategorie, kwoty i dane rachunku przykładowe (dane testowe) – ustali komitet.
 #
-# Daty biorą się z Ważnych dat (po id terminu), więc zmiana terminu zmienia też tabelę, blankiet i schodki.
-# Kwota pusta – strona pisze „XX zł” (do ustalenia).
+# Daty biorą się z Ważnych dat (po id terminu), więc zmiana terminu zmienia też tabelę i kartę przelewu.
+# Kwota pusta – strona pisze „XX zł” (do ustalenia). *_en – wersja angielska (puste: polska).
 
-# Do tego terminu (włącznie) obowiązuje niższa stawka.
+# Do tego terminu (włącznie) obowiązuje niższa stawka – pierwsza kolumna tabeli.
 nizszaDo: oplata
-# Ostatni dzień płatności (druga kolumna tabeli i termin na blankiecie).
+# Ostatni dzień płatności – druga kolumna tabeli i „Termin” na karcie przelewu.
 terminPlatnosci: koniec
 
 kategorie:
   - nazwa: Kategoria I
+    nazwa_en: Category I
   - nazwa: Kategoria II
+    nazwa_en: Category II
   - nazwa: Kategoria III
+    nazwa_en: Category III
 
 obejmuje: "W opłacie: udział we wszystkich sesjach, materiały, przerwy kawowe, obiady, kolacja Forum i wycieczka. Nocleg osobno."
-uwagi: "Kwoty brutto, z VAT. Opłaty bankowe po stronie wpłacającego. Sprawy finansowe: Osoba testowa 15, finanse@example.org."
+obejmuje_en: "The fee covers all sessions, conference materials, coffee breaks, lunches, the Forum dinner and the excursion. Accommodation is not included."
 
-# Blankiet przelewu (wzór). Pełny numer rachunku uczestnik zobaczy w panelu, po wysłaniu zgłoszenia.
+# Karta „Dane do przelewu”. Numer rachunku i IBAN – zera do czasu, gdy komitet poda prawdziwe.
 przelew:
+  bank: "[NAZWA BANKU]"
+  bank_adres: "[ADRES BANKU]"
+  rachunek: "00 0000 0000 0000 0000 0000 0000"
+  iban: "PL00 0000 0000 0000 0000 0000 0000"
+  swift: "[SWIFT]"
   odbiorca: Polskie Towarzystwo Matematyczne
+  odbiorca_en: Polish Mathematical Society
+  odbiorca_adres: "[ADRES ODBIORCY]"
+  # Wzór tytułu; w panelu uczestnik kopiuje gotowy tytuł ze swoim imieniem i numerem zgłoszenia.
   tytul: FMP2027 · Imię Nazwisko · nr zgłoszenia
-  faktura: Fakturę wystawiamy po zaksięgowaniu wpłaty, w KSeF. Dane do faktury podajesz w zgłoszeniu.
+  tytul_en: FMP2027 · First name Last name · registration no.
 
-# Zwrot przy rezygnacji – schodki. do: id terminu (puste – „później”); procent: część opłaty do zwrotu.
-# Bez potrąceń.
-zwrot:
-  - do: oplata
-    procent: 100
-    etykieta: całość
-  - do: koniec
-    procent: 50
-    etykieta: połowa
-  - procent: 0
-    etykieta: bez zwrotu
+faktura: "Fakturę wystawiamy po zaksięgowaniu wpłaty, w KSeF. Kwoty brutto, opłaty bankowe po stronie wpłacającego."
+faktura_en: "Invoices are issued after the payment is booked, via KSeF. Amounts are gross; bank charges are paid by the sender."
+
+wsparcie:
+  tytul: Wsparcie finansowe
+  tytul_en: Financial support
+  tekst: "[ZASADY – DO USTALENIA PRZEZ KOMITET. Np.: w uzasadnionych przypadkach, w miarę środków, można prosić o zniżkę lub zwolnienie z opłaty – napisz do komitetu.]"
+  tekst_en: "[RULES TO BE SET BY THE COMMITTEE. E.g.: in justified cases, and as funds allow, you can ask for a reduced fee or a waiver – write to the committee.]"

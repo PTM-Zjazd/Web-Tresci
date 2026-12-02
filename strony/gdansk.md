@@ -1,9 +1,6 @@
 ---
 tytul: "O Gdańsku"
-wstep: "Miasto Heweliusza i Fahrenheita. Na wolny wieczór: spacer śladem uczonych."
+tytul_en: "About Gdańsk"
+wstep: "Kilka miejsc na wieczór po wykładach albo na dzień przed Forum lub po nim."
+wstep_en: "A few places for an evening after the lectures, or for a day before or after the Forum."
 ---
-
-- **Droga Królewska** od Bramy Wyżynnej do Zielonej Bramy
-- **Dwór Artusa i Neptun** Długi Targ
-- **Hevelianum** Góra Gradowa
-- **Żuraw nad Motławą** Długie Pobrzeże

@@ -1,0 +1,32 @@
+# Program ramowy: wydarzenia poza wykładami plenarnymi i sesjami tematycznymi (te przychodzą
+# z danych programu – Arkusza). Kalendarz w dziale Program składa jedno i drugie.
+# Edycja w CMS: Program ramowy. Dane testowe.
+#
+# dzien – 0 = poniedziałek … 4 = piątek; od, do – GG:MM
+# typ   – nagrody (otwarcie, nagrody, zamknięcie), edu (edukacja i panele), tow (wydarzenia
+#         towarzyszące), posilek, przerwa
+# laureaci – przy wydarzeniu z nagrodami: „nagrody” (wręczenie – lista laureatów z nagrodami)
+#            albo „wyklady” (wykłady laureatów – lista z godzinami i tytułami)
+# *_en – wersja angielska (puste: polska)
+wydarzenia:
+  - { dzien: 0, od: '9:00', do: '10:00', typ: nagrody, laureaci: nagrody, tytul: Otwarcie i wręczenie nagród, tytul_en: Opening and award ceremony, sala: Aula główna, sala_en: Main auditorium, opis: 'Otwarcie Forum, nagrody PTM i Międzynarodowa Nagroda im. Stefana Banacha.', opis_en: 'Opening of the Forum, PTM awards and the Stefan Banach International Prize.' }
+  - { dzien: 0, od: '11:00', do: '11:30', typ: przerwa, tytul: Przerwa kawowa, tytul_en: Coffee break, sala: Hol, sala_en: Hall }
+  - { dzien: 0, od: '13:30', do: '15:00', typ: posilek, tytul: Obiad, tytul_en: Lunch, sala: Stołówka, sala_en: Canteen }
+  - { dzien: 0, od: '17:00', do: '17:30', typ: przerwa, tytul: Przerwa kawowa, tytul_en: Coffee break, sala: Hol, sala_en: Hall }
+  - { dzien: 0, od: '19:00', do: '21:00', typ: tow, tytul: Spotkanie powitalne, tytul_en: Welcome reception, sala: Miejsce testowe 1, sala_en: Test venue 1, opis: Wieczór na początek Forum., opis_en: An evening to start the Forum. }
+  - { dzien: 1, od: '10:00', do: '10:30', typ: przerwa, tytul: Przerwa kawowa, tytul_en: Coffee break, sala: Hol, sala_en: Hall }
+  - { dzien: 1, od: '12:30', do: '14:00', typ: posilek, tytul: Obiad, tytul_en: Lunch, sala: Stołówka, sala_en: Canteen }
+  - { dzien: 1, od: '16:00', do: '16:30', typ: przerwa, tytul: Przerwa kawowa, tytul_en: Coffee break, sala: Hol, sala_en: Hall }
+  - { dzien: 1, od: '16:30', do: '17:30', typ: edu, tytul: Panel dyskusyjny testowy 1, tytul_en: Test panel discussion 1, sala: Sale 5–6, sala_en: Rooms 5–6, opis: O nauczaniu matematyki – otwarty także dla nauczycieli., opis_en: On teaching mathematics – open to teachers as well. }
+  - { dzien: 1, od: '17:30', do: '18:30', typ: nagrody, laureaci: wyklady, tytul: Wykłady laureatów nagród, tytul_en: Award lectures, sala: Aula główna, sala_en: Main auditorium, opis: 'Laureat testowy 1–4, po 15 minut.', opis_en: 'Laureat testowy 1–4, 15 minutes each.' }
+  - { dzien: 2, od: '10:00', do: '10:30', typ: przerwa, tytul: Przerwa kawowa, tytul_en: Coffee break, sala: Hol, sala_en: Hall }
+  - { dzien: 2, od: '12:30', do: '14:00', typ: posilek, tytul: Obiad, tytul_en: Lunch, sala: Stołówka, sala_en: Canteen }
+  - { dzien: 2, od: '14:30', do: '18:00', typ: tow, tytul: Wycieczka, tytul_en: Excursion, sala: 'Zbiórka: Budynek testowy', sala_en: 'Meeting point: Test building', opis: 'Wycieczka testowa 1 – trasa i zapisy do ustalenia.', opis_en: 'Test excursion 1 – route and sign-up to be confirmed.' }
+  - { dzien: 2, od: '19:00', do: '21:00', typ: tow, tytul: Kolacja Forum, tytul_en: Forum dinner, sala: Miejsce testowe 2, sala_en: Test venue 2, opis: Uroczysta kolacja uczestników., opis_en: Formal dinner for participants. }
+  - { dzien: 3, od: '10:00', do: '10:30', typ: przerwa, tytul: Przerwa kawowa, tytul_en: Coffee break, sala: Hol, sala_en: Hall }
+  - { dzien: 3, od: '12:30', do: '14:00', typ: posilek, tytul: Obiad, tytul_en: Lunch, sala: Stołówka, sala_en: Canteen }
+  - { dzien: 3, od: '14:00', do: '16:00', typ: edu, tytul: Warsztaty testowe 1, tytul_en: Test workshop 1, sala: Sale 5–6, sala_en: Rooms 5–6, opis: Warsztaty dla nauczycieli i studentów., opis_en: A workshop for teachers and students. }
+  - { dzien: 3, od: '16:00', do: '16:30', typ: przerwa, tytul: Przerwa kawowa, tytul_en: Coffee break, sala: Hol, sala_en: Hall }
+  - { dzien: 4, od: '10:00', do: '10:30', typ: przerwa, tytul: Przerwa kawowa, tytul_en: Coffee break, sala: Hol, sala_en: Hall }
+  - { dzien: 4, od: '12:30', do: '13:00', typ: nagrody, tytul: Zamknięcie Forum, tytul_en: Closing of the Forum, sala: Aula główna, sala_en: Main auditorium, opis: Podsumowanie i zapowiedź 12. Forum., opis_en: Summary and announcement of the 12th Forum. }
+  - { dzien: 4, od: '13:00', do: '14:30', typ: posilek, tytul: Obiad, tytul_en: Lunch, sala: Stołówka, sala_en: Canteen }

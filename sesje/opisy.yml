@@ -1,0 +1,39 @@
+# Opisy sesji tematycznych (nazwa, sala, organizator i bloki są w danych programu – Arkuszu).
+# Edycja w CMS: Opisy sesji. id – identyfikator sesji z Arkusza (S01…). Dane testowe.
+sesje:
+  - id: S01
+    opis: "Opis testowy sesji 1. Tu organizatorzy przedstawią temat sesji i powiedzą, czego mogą spodziewać się słuchacze."
+    opis_en: "Test description of session 1. The organisers will introduce the topic of the session and what the audience can expect."
+  - id: S02
+    opis: "Opis testowy sesji 2. Tu organizatorzy przedstawią temat sesji i powiedzą, czego mogą spodziewać się słuchacze."
+    opis_en: "Test description of session 2. The organisers will introduce the topic of the session and what the audience can expect."
+  - id: S03
+    opis: "Opis testowy sesji 3. Tu organizatorzy przedstawią temat sesji i powiedzą, czego mogą spodziewać się słuchacze."
+    opis_en: "Test description of session 3. The organisers will introduce the topic of the session and what the audience can expect."
+  - id: S04
+    opis: "Opis testowy sesji 4. Tu organizatorzy przedstawią temat sesji i powiedzą, czego mogą spodziewać się słuchacze."
+    opis_en: "Test description of session 4. The organisers will introduce the topic of the session and what the audience can expect."
+  - id: S05
+    opis: "Opis testowy sesji 5. Tu organizatorzy przedstawią temat sesji i powiedzą, czego mogą spodziewać się słuchacze."
+    opis_en: "Test description of session 5. The organisers will introduce the topic of the session and what the audience can expect."
+  - id: S06
+    opis: "Opis testowy sesji 6. Tu organizatorzy przedstawią temat sesji i powiedzą, czego mogą spodziewać się słuchacze."
+    opis_en: "Test description of session 6. The organisers will introduce the topic of the session and what the audience can expect."
+  - id: S07
+    opis: "Opis testowy sesji 7. Tu organizatorzy przedstawią temat sesji i powiedzą, czego mogą spodziewać się słuchacze."
+    opis_en: "Test description of session 7. The organisers will introduce the topic of the session and what the audience can expect."
+  - id: S08
+    opis: "Opis testowy sesji 8. Tu organizatorzy przedstawią temat sesji i powiedzą, czego mogą spodziewać się słuchacze."
+    opis_en: "Test description of session 8. The organisers will introduce the topic of the session and what the audience can expect."
+  - id: S09
+    opis: "Opis testowy sesji 9. Tu organizatorzy przedstawią temat sesji i powiedzą, czego mogą spodziewać się słuchacze."
+    opis_en: "Test description of session 9. The organisers will introduce the topic of the session and what the audience can expect."
+  - id: S10
+    opis: "Opis testowy sesji 10. Tu organizatorzy przedstawią temat sesji i powiedzą, czego mogą spodziewać się słuchacze."
+    opis_en: "Test description of session 10. The organisers will introduce the topic of the session and what the audience can expect."
+  - id: S11
+    opis: "Opis testowy sesji 11. Tu organizatorzy przedstawią temat sesji i powiedzą, czego mogą spodziewać się słuchacze."
+    opis_en: "Test description of session 11. The organisers will introduce the topic of the session and what the audience can expect."
+  - id: S12
+    opis: "Opis testowy sesji 12. Tu organizatorzy przedstawią temat sesji i powiedzą, czego mogą spodziewać się słuchacze. To sesja edukacyjna, otwarta także dla nauczycieli."
+    opis_en: "Test description of session 12. The organisers will introduce the topic of the session and what the audience can expect. This is an education session, open to teachers as well."

@@ -1,54 +1,70 @@
-# Ważne daty Forum – jedno źródło dla całej strony: oś czasu na stronie głównej, „Najbliższy termin”,
-# zgłaszanie sesji, terminy Rejestracji, nagłówki tabeli opłat, termin na blankiecie przelewu,
-# schodki zwrotu i pojawienie się „Na miejscu” w menu (termin forum + 4 dni).
+# Ważne daty Forum – jedno źródło dla całej strony: „Ważne daty” i „Najbliższy termin” na stronie
+# głównej, terminy i nagłówki tabeli opłat w Rejestracji, zakres dat przyjazdu w formularzu,
+# kalendarz programu (dni Forum) i „Na miejscu”.
 # Edycja w CMS: Ważne daty. Terminy przykładowe (dane testowe).
 #
-# id      – stały identyfikator (opłaty, zwroty i strony odwołują się do terminu po id)
+# datyTestowe – daty są jeszcze umowne: program pisze „data testowa” zamiast dat dni Forum
+# id      – stały identyfikator (opłaty i strony odwołują się do terminu po id)
 # data    – dzień terminu; dataDo – ostatni dzień, gdy termin trwa kilka dni (samo Forum)
-# etykieta, krotka – puste: strona napisze datę sama („31 stycznia 2027”, „31.01”)
-# opis    – co się dzieje tego dnia
-# rejestracja – czy termin pokazać w „Terminach” na stronie Rejestracji
-# link, etykieta_linku – link na karcie terminu na osi czasu i przy „Najbliższym terminie”
-#           (ścieżka podstrony, np. rejestracja#oplaty, albo adres https://)
+# etykieta – jak napisać datę (np. „Data testowa 1”); puste: strona napisze datę sama
+# opis    – co się dzieje tego dnia; *_en – wersja angielska (puste: polska)
+# glowna  – pokaż w „Ważnych datach” na stronie głównej
+# link    – dokąd prowadzi „Najbliższy termin” (ścieżka podstrony, np. rejestracja, albo https://)
+datyTestowe: true
 terminy:
   - id: ogloszenie
     data: 2026-11-01
+    etykieta: Data testowa 5
+    etykieta_en: Test date 5
     opis: Ogłoszenie 11. Forum
-    rejestracja: false
+    opis_en: 11th Forum announced
+    glowna: false
   - id: sesje
     data: 2027-01-31
+    etykieta: Data testowa 1
+    etykieta_en: Test date 1
     opis: Propozycje sesji tematycznych
-    rejestracja: false
-    link: rejestracja#zgloszenie-sesji
-    etykieta_linku: Jak zgłosić sesję
+    opis_en: Proposals for thematic sessions
+    glowna: true
+    link: rejestracja
   - id: rejestracja
     data: 2027-03-01
+    etykieta: Data testowa 6
+    etykieta_en: Test date 6
     opis: Otwarcie rejestracji
-    rejestracja: true
+    opis_en: Registration opens
+    glowna: false
     link: rejestracja
-    etykieta_linku: Rejestracja
   - id: abstrakty
     data: 2027-05-15
+    etykieta: Data testowa 2
+    etykieta_en: Test date 2
     opis: Nadsyłanie abstraktów
-    rejestracja: true
+    opis_en: Abstract submission
+    glowna: true
     link: rejestracja
-    etykieta_linku: Rejestracja
   - id: oplata
     data: 2027-06-30
+    etykieta: Data testowa 3
+    etykieta_en: Test date 3
     opis: Opłata w niższej stawce
-    rejestracja: true
-    link: rejestracja#oplaty
-    etykieta_linku: Opłaty
+    opis_en: Lower fee deadline
+    glowna: true
+    link: rejestracja
   - id: koniec
     data: 2027-07-31
+    etykieta: Data testowa 7
+    etykieta_en: Test date 7
     opis: Koniec rejestracji i ostatni dzień opłaty
-    rejestracja: true
+    opis_en: Registration closes, last day for payment
+    glowna: false
     link: rejestracja
-    etykieta_linku: Rejestracja
   - id: forum
     data: 2027-09-06
     dataDo: 2027-09-10
+    etykieta: Data testowa 4
+    etykieta_en: Test date 4
     opis: 11. Forum w Gdańsku
-    rejestracja: true
+    opis_en: 11th Forum in Gdańsk
+    glowna: true
     link: program
-    etykieta_linku: Program
