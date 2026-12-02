@@ -44,7 +44,7 @@ wydarzenia:
     kiedy: Lipiec 2009
     kiedy_en: July 2009
     miasto: Kraków
-    link: http://www.3forum.ptm.agh.edu.pl/
+    # Bez linku: strona 3forum.ptm.agh.edu.pl już nie istnieje (domena się nie rozwiązuje).
   - data: 2010-07-02
     typ: forum
     nazwa: 4. Forum Matematyków Polskich
