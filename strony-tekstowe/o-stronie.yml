@@ -66,11 +66,11 @@ sekcje:
     tresc: |-
       Krój Schibsted Grotesk jest udostępniony na licencji SIL Open Font License.
 
-      Na mapie nieba na stronie głównej są wszystkie gwiazdozbiory Heweliusza, gdańskiego astronoma, narysowane według położeń gwiazd z katalogu [źródło testowe]. W miejscu gwiazd stoją obiekty matematyczne. Każdy dział strony ma w banerze jeden z tych gwiazdozbiorów.
+      Na mapie nieba na stronie głównej są wszystkie gwiazdozbiory Heweliusza, gdańskiego astronoma, narysowane według położeń gwiazd z katalogu [źródło testowe]. W gwiazdozbiorach, które prowadzą do działów strony, w miejscu gwiazd stoją obiekty matematyczne. Każdy dział strony ma w banerze jeden z tych gwiazdozbiorów.
     tresc_en: |-
       The Schibsted Grotesk typeface is available under the SIL Open Font License.
 
-      The star map on the home page shows all the constellations introduced by Hevelius, the Gdańsk astronomer, drawn from star positions in the [źródło testowe] catalogue. Mathematical objects stand in place of the stars. Each section of the site has one of these constellations in its banner.
+      The star map on the home page shows all the constellations introduced by Hevelius, the Gdańsk astronomer, drawn from star positions in the [źródło testowe] catalogue. In the constellations that lead to the sections of the site, mathematical objects stand in place of the stars. Each section of the site has one of these constellations in its banner.
   - kotwica: prywatnosc
     naglowek: Prywatność
     naglowek_en: Privacy
