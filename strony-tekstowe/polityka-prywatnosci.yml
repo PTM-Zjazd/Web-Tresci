@@ -1,0 +1,120 @@
+# Strona tekstowa ze stopki: Polityka prywatności. Edycja w CMS: Strony tekstowe.
+#
+# tytul, opis – tytuł i zdanie pod nim w banerze (opis także dla wyszukiwarek)
+# zmiana      – „Ostatnia zmiana: …” pod spisem treści
+# sekcje      – kotwica (adres strona#kotwica), nagłówek (trafia do spisu treści), treść, pary
+# tresc       – akapity rozdzielone pustą linią; wiersze zaczynające się od „- ” to lista;
+#               link: [tekst](adres) – adres https://, mailto: albo ścieżka podstrony, np. panel
+# pary        – tabelka klucz–wartość pod treścią
+# *_en        – wersja angielska (puste: polska). Znaczniki w nawiasach [ ] zostają do podmiany.
+tytul: Polityka prywatności
+tytul_en: Privacy policy
+opis: Jakie dane zbieramy, po co i jak długo je trzymamy
+opis_en: What data we collect, why, and how long we keep it
+zmiana: '[data testowa 5]'
+sekcje:
+  - kotwica: kto
+    naglowek: Kto odpowiada za Twoje dane
+    naglowek_en: Who is responsible for your data
+    tresc: |-
+      Administratorem danych jest Polskie Towarzystwo Matematyczne, [adres testowy]. Forum współorganizuje Uniwersytet Gdański.
+
+      W sprawach danych osobowych pisz na [ADRES E-MAIL]. Odpowiadamy w ciągu miesiąca.
+    tresc_en: |-
+      The data controller is the Polish Mathematical Society, [adres testowy]. The Forum is co-organised by the University of Gdańsk.
+
+      For anything concerning your personal data, write to [ADRES E-MAIL]. We reply within one month.
+  - kotwica: co
+    naglowek: Jakie dane zbieramy
+    naglowek_en: What data we collect
+    tresc: Zbieramy tylko to, co jest potrzebne do organizacji Forum.
+    tresc_en: We collect only what is needed to organise the Forum.
+    pary:
+      - k: Rejestracja
+        k_en: Registration
+        v: Imię, nazwisko, e-mail, afiliacja, kategoria opłaty, daty przyjazdu i wyjazdu, wymogi żywieniowe, uwagi
+        v_en: First name, last name, e-mail, affiliation, fee category, arrival and departure dates, dietary requirements, comments
+      - k: Faktura
+        k_en: Invoice
+        v: Dane nabywcy, jeśli zaznaczysz „Potrzebuję faktury”
+        v_en: Buyer details, if you tick “I need an invoice”
+      - k: Referat
+        k_en: Talk
+        v: Tytuł, autorzy, klasyfikacja MSC i abstrakt w PDF
+        v_en: Title, authors, MSC classification and abstract in PDF
+      - k: Panel uczestnika
+        k_en: Participant panel
+        v: Jednorazowe kody logowania wysyłane e-mailem
+        v_en: One-time login codes sent by e-mail
+  - kotwica: po-co
+    naglowek: Po co i na jakiej podstawie
+    naglowek_en: Why and on what legal basis
+    tresc: |-
+      - Organizacja Forum i Twojego udziału – art. 6 ust. 1 lit. b RODO.
+      - Rozliczenie opłaty i wystawienie faktury – obowiązek prawny, art. 6 ust. 1 lit. c RODO.
+      - Imię, nazwisko i afiliacja na publicznej liście uczestników – tylko za Twoją zgodą, art. 6 ust. 1 lit. a RODO. Zgodę zmienisz w [panelu uczestnika](panel).
+      - Wymogi żywieniowe – tylko po to, żeby przygotować posiłki. Do cateringu trafia sama liczba porcji danego rodzaju, bez nazwisk.
+    tresc_en: |-
+      - Organising the Forum and your participation – Article 6(1)(b) GDPR.
+      - Settling the fee and issuing an invoice – a legal obligation, Article 6(1)(c) GDPR.
+      - Your name and affiliation on the public list of participants – only with your consent, Article 6(1)(a) GDPR. You can change your consent in the [participant panel](panel).
+      - Dietary requirements – only to prepare meals. The caterer receives only the number of portions of each kind, without names.
+  - kotwica: komu
+    naglowek: Komu je przekazujemy
+    naglowek_en: Who we share it with
+    tresc: |-
+      Nie sprzedajemy danych i nie używamy ich do reklam. Dostęp mają tylko osoby z komitetu organizacyjnego, które zajmują się rejestracją.
+
+      - Google – przechowywanie zgłoszeń i wysyłka e-maili (Google Workspace).
+      - GitHub – hosting strony. Trafiają tam tylko treści publiczne: program, abstrakty przyjętych referatów i lista uczestników, którzy się na to zgodzili.
+
+      Obie firmy mogą przetwarzać dane poza Europejskim Obszarem Gospodarczym. Podstawą jest decyzja Komisji Europejskiej w sprawie EU-US Data Privacy Framework.
+    tresc_en: |-
+      We do not sell data or use it for advertising. Only the members of the organising committee who handle registration have access to it.
+
+      - Google – storing registrations and sending e-mails (Google Workspace).
+      - GitHub – website hosting. Only public content goes there: the programme, abstracts of accepted talks and the list of participants who agreed to appear on it.
+
+      Both companies may process data outside the European Economic Area. This is based on the European Commission’s decision on the EU-US Data Privacy Framework.
+  - kotwica: jak-dlugo
+    naglowek: Jak długo je trzymamy
+    naglowek_en: How long we keep it
+    pary:
+      - k: Zgłoszenia
+        k_en: Registrations
+        v: Do [data testowa 6], potem usuwamy
+        v_en: Until [data testowa 6], then deleted
+      - k: Wymogi żywieniowe
+        k_en: Dietary requirements
+        v: Usuwamy zaraz po Forum
+        v_en: Deleted right after the Forum
+      - k: Dokumenty księgowe
+        k_en: Accounting documents
+        v: 5 lat od końca roku, w którym wystawiono fakturę
+        v_en: 5 years from the end of the year in which the invoice was issued
+      - k: Program i abstrakty
+        k_en: Programme and abstracts
+        v: Zostają na stronie jako archiwum Forum
+        v_en: Remain on the website as the Forum archive
+  - kotwica: prawa
+    naglowek: Twoje prawa
+    naglowek_en: Your rights
+    tresc: |-
+      Możesz zażądać dostępu do swoich danych, ich poprawienia, usunięcia, ograniczenia przetwarzania lub przeniesienia, a także wnieść sprzeciw. Zgodę na listę uczestników możesz w każdej chwili wycofać.
+
+      Jeśli uważasz, że przetwarzamy dane niezgodnie z prawem, możesz złożyć skargę do Prezesa Urzędu Ochrony Danych Osobowych.
+    tresc_en: |-
+      You can ask for access to your data, its correction, erasure, restriction of processing or transfer, and you can object to processing. You can withdraw your consent to the list of participants at any time.
+
+      If you believe we process your data unlawfully, you can lodge a complaint with the President of the Personal Data Protection Office (UODO).
+  - kotwica: przegladarka
+    naglowek: Ciasteczka i pamięć przeglądarki
+    naglowek_en: Cookies and browser storage
+    tresc: |-
+      Strona nie używa ciasteczek, analityki ani narzędzi śledzących.
+
+      Twój plan i wybrany tryb (jasny albo ciemny) zapisujemy tylko w pamięci Twojej przeglądarki – nie trafiają do nas. Tam też czeka szkic formularza rejestracji, dopóki go nie wyślesz. Wszystko znika po wyczyszczeniu danych przeglądarki.
+    tresc_en: |-
+      The website uses no cookies, analytics or tracking tools.
+
+      Your schedule and the chosen mode (light or dark) are stored only in your browser – they never reach us. A draft of the registration form also waits there until you send it. All of it disappears when you clear your browser data.

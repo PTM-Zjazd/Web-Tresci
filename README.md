@@ -17,7 +17,8 @@ Program (sesje, referaty, sale) nie jest tutaj: przychodzi z backendu.
 
 | Katalog | Zawartość |
 |---|---|
-| `strony/` | „O wydarzeniu” na stronie głównej (`o-wydarzeniu`), Edukacja (`edukacja`), Pobyt (`pobyt`, `miejsce`, `dojazd`, `noclegi`, `gdansk`, `na-miejscu`), O Forum (`o-forum`, `komitet-naukowy`, `komitet-organizacyjny`, `organizatorzy`, `kontakt`) i strony prawne: wstęp, nagłówek i treść (Pobyt), zestawienie (etykieta – tekst), listy (etykieta – wartość – dopisek, z linkiem, np. „Otwórz w mapach” – bez osadzonej mapy), obrazy w `strony/obrazy/`. Linki w treści piszemy od korzenia strony, np. `/program/edukacja/` |
+| `strony/` | „O wydarzeniu” na stronie głównej (`o-wydarzeniu`), Edukacja (`edukacja`), Pobyt (`pobyt`, `miejsce`, `dojazd`, `noclegi`, `gdansk`, `na-miejscu`), O Forum (`o-forum`, `komitet-naukowy`, `komitet-organizacyjny`, `organizatorzy`, `kontakt`): wstęp, nagłówek i treść (Pobyt), zestawienie (etykieta – tekst), listy (etykieta – wartość – dopisek, z linkiem, np. „Otwórz w mapach” – bez osadzonej mapy), obrazy w `strony/obrazy/`. Linki w treści piszemy od korzenia strony, np. `/program/edukacja/` |
+| `strony-tekstowe/` | strony ze stopki: Polityka prywatności, Deklaracja dostępności, O stronie – tytuł, zdanie pod nim, „Ostatnia zmiana”, sekcje (kotwica, nagłówek do spisu treści, treść: akapity, listy „- ”, linki `[tekst](adres)`; tabelka klucz–wartość); pola `_en` – wersja angielska |
 | `wazne-daty/terminy.yml` | terminy – jedno źródło: oś czasu na głównej (z linkiem na karcie), „Najbliższy termin”, zgłaszanie sesji, terminy, tabela opłat, blankiet i schodki zwrotu w Rejestracji, „Na miejscu” w menu w czasie Forum |
 | `oplaty/oplaty.yml` | kategorie i stawki (puste – „XX zł”), co obejmuje opłata, uwagi, blankiet przelewu (wzór, bez numeru rachunku), schodki zwrotu przy rezygnacji; daty przez identyfikatory z Ważnych dat |
 | `komitety/` | komitet naukowy i organizacyjny (osoby; strona sortuje alfabetycznie) |

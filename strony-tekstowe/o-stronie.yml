@@ -1,0 +1,78 @@
+# Strona tekstowa ze stopki: O stronie. Edycja w CMS: Strony tekstowe.
+# Pola – zob. polityka-prywatnosci.yml. Nazw uczelni i gwiazdozbiorów nie tłumaczymy.
+tytul: O stronie
+tytul_en: About this site
+opis: Kto ją zrobił, z czego i na jakiej licencji są zdjęcia
+opis_en: Who made it, what it is built with and how the photos are licensed
+zmiana: '[data testowa 5]'
+sekcje:
+  - kotwica: kto
+    naglowek: Kto ją zrobił
+    naglowek_en: Who made it
+    tresc: |-
+      Stronę zaprojektował i zbudował Szymon Cygan (Uniwersytet Wrocławski) dla komitetu organizacyjnego 11. Forum Matematyków Polskich. Treści przygotowuje komitet.
+
+      Uwagi o stronie: [ADRES E-MAIL].
+    tresc_en: |-
+      The website was designed and built by Szymon Cygan (Uniwersytet Wrocławski) for the organising committee of the 11th Forum of Polish Mathematicians. The content is prepared by the committee.
+
+      Comments about the website: [ADRES E-MAIL].
+  - kotwica: technologia
+    naglowek: Z czego jest zrobiona
+    naglowek_en: What it is built with
+    pary:
+      - k: Strona
+        k_en: Website
+        v: Astro, hosting GitHub Pages
+        v_en: Astro, hosted on GitHub Pages
+      - k: Treści
+        k_en: Content
+        v: Sveltia CMS – komitet edytuje je bez programowania
+        v_en: Sveltia CMS – the committee edits it without programming
+      - k: Rejestracja
+        k_en: Registration
+        v: Google Apps Script i Arkusz Google
+        v_en: Google Apps Script and Google Sheets
+      - k: Kod źródłowy
+        k_en: Source code
+        v: '[github.com/PTM-Zjazd](https://github.com/PTM-Zjazd)'
+  - kotwica: zdjecia
+    naglowek: Zdjęcia
+    naglowek_en: Photos
+    tresc: Zdjęcia Gdańska w banerach pochodzą z serwisu Unsplash i są używane na jego licencji.
+    tresc_en: The photos of Gdańsk in the banners come from Unsplash and are used under the Unsplash licence.
+    pary:
+      - k: Żuraw nocą
+        k_en: The Crane at night
+        v: Autor testowy 1, Unsplash
+      - k: Panorama Gdańska
+        k_en: Panorama of Gdańsk
+        v: Autor testowy 2, Unsplash
+      - k: Dachy Głównego Miasta
+        k_en: Rooftops of the Main Town
+        v: Autor testowy 3, Unsplash
+      - k: Kamienice
+        k_en: Townhouses
+        v: Autor testowy 4, Unsplash
+      - k: Panorama nocą
+        k_en: Panorama at night
+        v: Autor testowy 5, Unsplash
+      - k: Fontanna Neptuna
+        k_en: Neptune’s Fountain
+        v: Autor testowy 6, Unsplash
+  - kotwica: pismo
+    naglowek: Pismo i mapa nieba
+    naglowek_en: Typeface and star map
+    tresc: |-
+      Krój Schibsted Grotesk jest udostępniony na licencji SIL Open Font License.
+
+      Gwiazdozbiory w banerach, w tym te Heweliusza – Ryś, Jaszczurka, Tarcza Sobieskiego, Lisek i Mały Lew – rysujemy z pozycji gwiazd z katalogu [źródło testowe]. Heweliusz był gdańszczaninem.
+    tresc_en: |-
+      The Schibsted Grotesk typeface is available under the SIL Open Font License.
+
+      The constellations in the banners, including those introduced by Hevelius – Ryś, Jaszczurka, Tarcza Sobieskiego, Lisek and Mały Lew – are drawn from star positions in the [źródło testowe] catalogue. Hevelius was born and worked in Gdańsk.
+  - kotwica: prywatnosc
+    naglowek: Prywatność
+    naglowek_en: Privacy
+    tresc: Strona nie używa ciasteczek ani analityki. Szczegóły są w [polityce prywatności](polityka-prywatnosci).
+    tresc_en: The website uses no cookies or analytics. Details are in the [privacy policy](polityka-prywatnosci).

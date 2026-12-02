@@ -1,0 +1,93 @@
+# Strona tekstowa ze stopki: Deklaracja dostępności. Edycja w CMS: Strony tekstowe.
+# Pola – zob. polityka-prywatnosci.yml.
+tytul: Deklaracja dostępności
+tytul_en: Accessibility statement
+opis: Na ile strona jest dostępna i jak zgłosić problem
+opis_en: How accessible the website is and how to report a problem
+zmiana: '[data testowa 5]'
+sekcje:
+  - kotwica: wstep
+    naglowek: Wstęp
+    naglowek_en: Introduction
+    tresc: Polskie Towarzystwo Matematyczne chce, żeby strona 11. Forum Matematyków Polskich była dostępna dla wszystkich, zgodnie z ustawą z dnia 4 kwietnia 2019 r. o dostępności cyfrowej stron internetowych i aplikacji mobilnych podmiotów publicznych.
+    tresc_en: The Polish Mathematical Society wants the website of the 11th Forum of Polish Mathematicians to be accessible to everyone, in line with the Act of 4 April 2019 on the digital accessibility of websites and mobile applications of public sector bodies.
+  - kotwica: daty
+    naglowek: Daty
+    naglowek_en: Dates
+    pary:
+      - k: Publikacja strony
+        k_en: Website published
+        v: '[data testowa 4]'
+      - k: Ostatnia aktualizacja
+        k_en: Last updated
+        v: '[data testowa 5]'
+      - k: Sporządzenie deklaracji
+        k_en: Statement prepared
+        v: '[data testowa 5], samoocena autora strony'
+        v_en: '[data testowa 5], self-assessment by the website’s author'
+  - kotwica: status
+    naglowek: Status zgodności
+    naglowek_en: Compliance status
+    tresc: Strona jest częściowo zgodna z WCAG 2.1 na poziomie AA. Niezgodności wymieniamy niżej.
+    tresc_en: The website is partially compliant with WCAG 2.1 at level AA. The non-compliances are listed below.
+  - kotwica: niedostepne
+    naglowek: Treści niedostępne
+    naglowek_en: Non-accessible content
+    tresc: |-
+      - Abstrakty w PDF przygotowują autorzy referatów. Nie wszystkie mają warstwę tekstową i tagi – czytniki ekranu mogą ich nie odczytać. Na prośbę przygotujemy wersję tekstową.
+      - Wzory matematyczne w abstraktach są częścią plików PDF i nie mają opisu alternatywnego.
+      - Zdjęcia w banerach są dekoracyjne i nie mają opisu.
+    tresc_en: |-
+      - Abstracts in PDF are prepared by the authors of the talks. Not all of them have a text layer and tags – screen readers may not read them. We will prepare a text version on request.
+      - Mathematical formulas in the abstracts are part of the PDF files and have no text alternative.
+      - The photos in the banners are decorative and have no description.
+  - kotwica: ulatwienia
+    naglowek: Ułatwienia
+    naglowek_en: Accessibility features
+    tresc: |-
+      - Całą stronę obsłużysz klawiaturą; widoczne jest zaznaczenie aktywnego elementu.
+      - Tekst można powiększyć do 200% bez utraty treści.
+      - Kolory tekstu spełniają wymagania kontrastu.
+      - Strona ma tryb ciemny i wersję angielską.
+    tresc_en: |-
+      - You can use the whole website with a keyboard; the focused element is clearly marked.
+      - Text can be enlarged to 200% without loss of content.
+      - Text colours meet the contrast requirements.
+      - The website has a dark mode and an English version.
+  - kotwica: kontakt
+    naglowek: Informacje zwrotne i kontakt
+    naglowek_en: Feedback and contact
+    tresc: Jeśli coś na stronie jest dla Ciebie niedostępne, napisz na [ADRES E-MAIL]. Kontakt w sprawie dostępności – [osoba testowa], [ADRES E-MAIL].
+    tresc_en: If something on the website is not accessible to you, write to [ADRES E-MAIL]. Contact person for accessibility – [osoba testowa], [ADRES E-MAIL].
+  - kotwica: procedura
+    naglowek: Żądanie zapewnienia dostępności
+    naglowek_en: Requesting accessibility
+    tresc: |-
+      Każdy może zażądać udostępnienia strony lub jej części, przesłania treści w innej formie albo zapewnienia dostępu alternatywnego. Żądanie powinno zawierać dane kontaktowe, wskazanie strony lub elementu i preferowany sposób udostępnienia.
+
+      Odpowiemy niezwłocznie, najpóźniej w ciągu 7 dni. Jeśli to niemożliwe, poinformujemy o nowym terminie – nie dłuższym niż 2 miesiące – albo zaproponujemy alternatywę.
+
+      Po odmowie można złożyć skargę do podmiotu publicznego, a potem wniosek do Rzecznika Praw Obywatelskich.
+    tresc_en: |-
+      Anyone can ask for the website or a part of it to be made accessible, for content to be sent in another form, or for alternative access. The request should include contact details, the page or element concerned and the preferred form of access.
+
+      We will reply without delay, within 7 days at the latest. If that is not possible, we will tell you the new deadline – no longer than 2 months – or propose an alternative.
+
+      If the request is refused, you can lodge a complaint with the public body, and then an application with the Commissioner for Human Rights (Rzecznik Praw Obywatelskich).
+  - kotwica: budynek
+    naglowek: Dostępność budynku
+    naglowek_en: Building accessibility
+    tresc: |-
+      Wykłady odbywają się w Budynku testowym 1, [adres testowy]. Szczegóły wejścia i sal są na stronie [Miejsce wykładów](pobyt/miejsce).
+
+      - Wejście główne bez progów, drzwi otwierane automatycznie.
+      - Windy na wszystkie piętra; toalety dostosowane na każdym piętrze.
+      - Do budynku można wejść z psem asystującym.
+      - Tłumacz polskiego języka migowego – na prośbę zgłoszoną w formularzu rejestracyjnym.
+    tresc_en: |-
+      The lectures take place in Test building 1, [adres testowy]. Details of the entrance and rooms are on the [Venue](pobyt/miejsce) page.
+
+      - Step-free main entrance with automatic doors.
+      - Lifts to all floors; accessible toilets on every floor.
+      - Assistance dogs are welcome in the building.
+      - Polish Sign Language interpreter – on request in the registration form.
