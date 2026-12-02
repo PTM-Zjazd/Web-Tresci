@@ -1,0 +1,9 @@
+# Patronat honorowy (strona główna i O Forum → Organizatorzy i patronat). Edycja w CMS: Patroni.
+# Bez logo strona pokazuje miejsce z nazwą. Dane testowe.
+patroni:
+  - nazwa: Patron testowy 1
+    nazwa_en: Test patron 1
+  - nazwa: Patron testowy 2
+    nazwa_en: Test patron 2
+  - nazwa: Patron testowy 3
+    nazwa_en: Test patron 3
