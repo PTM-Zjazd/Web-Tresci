@@ -5,35 +5,44 @@ osoby:
     nazwisko: testowa 13
     afiliacja: Uczelnia testowa 1
     opis: Koordynacja
+    opis_en: Coordination
   - imie: Osoba
     nazwisko: testowa 14
     afiliacja: Uczelnia testowa 2
     opis: Sekretariat
+    opis_en: Secretariat
   - imie: Osoba
     nazwisko: testowa 15
     afiliacja: Uczelnia testowa 3
     opis: Finanse i opłaty
+    opis_en: Finance and fees
   - imie: Osoba
     nazwisko: testowa 16
     afiliacja: Uczelnia testowa 1
     opis: Program i sesje
+    opis_en: Programme and sessions
   - imie: Osoba
     nazwisko: testowa 17
     afiliacja: Uczelnia testowa 2
     opis: Rejestracja i panel uczestnika
+    opis_en: Registration and participant panel
   - imie: Osoba
     nazwisko: testowa 18
     afiliacja: Uczelnia testowa 3
     opis: Strona i komunikacja
+    opis_en: Website and communication
   - imie: Osoba
     nazwisko: testowa 19
     afiliacja: Uczelnia testowa 1
     opis: Wydarzenia towarzyszące
+    opis_en: Social programme
   - imie: Osoba
     nazwisko: testowa 20
     afiliacja: Uczelnia testowa 2
     opis: Sale i technika
+    opis_en: Rooms and equipment
   - imie: Osoba
     nazwisko: testowa 21
     afiliacja: Uczelnia testowa 3
     opis: Wolontariusze
+    opis_en: Volunteers
