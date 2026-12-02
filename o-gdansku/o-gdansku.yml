@@ -1,0 +1,67 @@
+# O Gdańsku (Pobyt › O Gdańsku): zdjęcia miejsc i „Dalej od centrum”. Edycja w CMS: O Gdańsku.
+#
+# zdjecia – nazwa i opis pod zdjęciem; foto – jedno ze zdjęć strony (neptun, zuraw, panorama, dachy,
+#           panoramaNoca, kamienice); kadr – które miejsce zdjęcia pokazać (CSS object-position)
+# dalej   – wiersze „miejsce – co tam jest – jak dojechać”
+# *_en – wersja angielska (puste: polska)
+zdjecia:
+  - nazwa: Długi Targ i Fontanna Neptuna
+    nazwa_en: Long Market and Neptune's Fountain
+    opis: Reprezentacyjna ulica Głównego Miasta
+    opis_en: The grand street of the Main Town
+    foto: neptun
+    kadr: center 40%
+  - nazwa: Żuraw nad Motławą
+    nazwa_en: The Crane on the Motława
+    opis: Średniowieczny dźwig portowy, dziś oddział Narodowego Muzeum Morskiego
+    opis_en: A medieval port crane, now part of the National Maritime Museum
+    foto: zuraw
+    kadr: 30% center
+  - nazwa: Panorama Głównego Miasta
+    nazwa_en: Main Town panorama
+    opis: Kamienice i wieże widziane znad rzeki
+    opis_en: Town houses and towers seen from the river
+    foto: panorama
+  - nazwa: Dachy Starego Miasta
+    nazwa_en: Old Town rooftops
+    opis: Najlepiej z wieży Bazyliki Mariackiej albo ratusza
+    opis_en: Best seen from the tower of St Mary's Church or the town hall
+    foto: dachy
+  - nazwa: Nabrzeże nocą
+    nazwa_en: The waterfront at night
+    opis: Spacer wzdłuż Motławy po zmroku
+    opis_en: A walk along the Motława after dark
+    foto: panoramaNoca
+  - nazwa: Kamienice Głównego Miasta
+    nazwa_en: Main Town houses
+    opis: Wąskie fasady i szczyty
+    opis_en: Narrow facades and gables
+    foto: kamienice
+dalej:
+  - k: Oliwa
+    v: Katedra i Park Oliwski
+    v_en: Oliwa Cathedral and Park
+    d: Tramwajem z centrum
+    d_en: By tram from the centre
+  - k: Westerplatte
+    v: Miejsce bitwy z września 1939
+    v_en: Site of the battle of September 1939
+    d: Autobusem, a w sezonie także statkiem z centrum
+    d_en: By bus, and in season also by boat from the centre
+  - k: Stocznia
+    k_en: Shipyard
+    v: Europejskie Centrum Solidarności
+    v_en: European Solidarity Centre
+    d: Muzeum przy historycznej bramie stoczni
+    d_en: Museum by the historic shipyard gate
+  - k: Morze
+    k_en: The sea
+    v: Plaża i molo w Brzeźnie
+    v_en: Beach and pier in Brzeźno
+    d: Tramwajem z centrum
+    d_en: By tram from the centre
+  - k: Sopot
+    v: Molo w Sopocie
+    v_en: Sopot pier
+    d: Kilkanaście minut kolejką SKM
+    d_en: A short ride on the SKM train
