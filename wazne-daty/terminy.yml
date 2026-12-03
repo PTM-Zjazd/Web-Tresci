@@ -20,6 +20,14 @@ terminy:
     opis: Ogłoszenie 11. Forum
     opis_en: 11th Forum announced
     glowna: false
+  - id: rejestracja
+    data: 2027-01-07
+    etykieta: Data testowa 6
+    etykieta_en: Test date 6
+    opis: Otwarcie rejestracji
+    opis_en: Registration opens
+    glowna: false
+    link: rejestracja
   - id: sesje
     data: 2027-01-31
     etykieta: Data testowa 1
@@ -30,14 +38,6 @@ terminy:
     link: rejestracja
     etykieta_linku: Zgłoś propozycję sesji
     etykieta_linku_en: Propose a session
-  - id: rejestracja
-    data: 2027-03-01
-    etykieta: Data testowa 6
-    etykieta_en: Test date 6
-    opis: Otwarcie rejestracji
-    opis_en: Registration opens
-    glowna: false
-    link: rejestracja
   - id: abstrakty
     data: 2027-05-15
     etykieta: Data testowa 2
