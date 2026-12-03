@@ -2,6 +2,8 @@
 imie: "Prelegent"
 nazwisko: "testowy 3"
 afiliacja: "Uczelnia testowa 3"
+dziedzina: "Topologia"
+dziedzina_en: "Topology"
 rodzaj: plenarny
 prelegent_id: p3
 stronaDomowa: "https://example.org/"

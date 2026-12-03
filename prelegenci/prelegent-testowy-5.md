@@ -2,6 +2,8 @@
 imie: "Prelegent"
 nazwisko: "testowy 5"
 afiliacja: "Uczelnia testowa 5"
+dziedzina: "Teoria liczb"
+dziedzina_en: "Number theory"
 rodzaj: plenarny
 prelegent_id: p5
 stronaDomowa: "https://example.org/"

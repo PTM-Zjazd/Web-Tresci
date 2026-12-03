@@ -2,6 +2,8 @@
 imie: "Prelegent"
 nazwisko: "testowy 1"
 afiliacja: "Uczelnia testowa 1"
+dziedzina: "Analiza"
+dziedzina_en: "Analysis"
 rodzaj: plenarny
 prelegent_id: p1
 stronaDomowa: "https://example.org/"

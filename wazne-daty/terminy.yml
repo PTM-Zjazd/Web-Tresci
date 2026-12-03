@@ -10,6 +10,7 @@
 # opis    – co się dzieje tego dnia; *_en – wersja angielska (puste: polska)
 # glowna  – pokaż w „Ważnych datach” na stronie głównej
 # link    – dokąd prowadzi „Najbliższy termin” (ścieżka podstrony, np. rejestracja, albo https://)
+# etykieta_linku – tekst przycisku na karcie najbliższego terminu na stronie głównej (puste: „Szczegóły”)
 datyTestowe: true
 terminy:
   - id: ogloszenie
@@ -27,6 +28,8 @@ terminy:
     opis_en: Proposals for thematic sessions
     glowna: true
     link: rejestracja
+    etykieta_linku: Zgłoś propozycję sesji
+    etykieta_linku_en: Propose a session
   - id: rejestracja
     data: 2027-03-01
     etykieta: Data testowa 6
@@ -43,6 +46,8 @@ terminy:
     opis_en: Abstract submission
     glowna: true
     link: rejestracja
+    etykieta_linku: Wyślij abstrakt
+    etykieta_linku_en: Submit an abstract
   - id: oplata
     data: 2027-06-30
     etykieta: Data testowa 3
@@ -51,6 +56,8 @@ terminy:
     opis_en: Lower fee deadline
     glowna: true
     link: rejestracja
+    etykieta_linku: Zarejestruj się
+    etykieta_linku_en: Register
   - id: koniec
     data: 2027-07-31
     etykieta: Data testowa 7
@@ -68,3 +75,5 @@ terminy:
     opis_en: 11th Forum in Gdańsk
     glowna: true
     link: program
+    etykieta_linku: Zobacz program
+    etykieta_linku_en: See the programme

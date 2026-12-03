@@ -2,6 +2,8 @@
 imie: "Prelegent"
 nazwisko: "testowy 4"
 afiliacja: "Uczelnia testowa 4"
+dziedzina: "Probabilistyka"
+dziedzina_en: "Probability"
 rodzaj: plenarny
 prelegent_id: p4
 stronaDomowa: "https://example.org/"
